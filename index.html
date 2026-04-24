@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🍩 Donut SMP Shop</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>🍩 DONUT SMP SHOP 🍩</h1>
+    <p class="tagline">The #1 place to get Donut SMP coins!</p>
+    <div class="cart-icon" onclick="toggleCart()">
+      🛒 Cart (<span id="cart-count">0</span>)
+    </div>
+  </header>
+
+  <main>
+    <section class="packages">
+      <div class="package" data-amount="1000000" data-price="2.99">
+        <div class="package-icon">💰</div>
+        <h2>Starter Pack</h2>
+        <p class="coins">1,000,000 coins</p>
+        <p class="price">$2.99</p>
+        <button onclick="addToCart('Starter Pack', 2.99)">Buy Now</button>
+      </div>
+
+      <div class="package popular" data-amount="10000000" data-price="19.99">
+        <div class="badge">🔥 POPULAR</div>
+        <div class="package-icon">💎</div>
+        <h2>Pro Pack</h2>
+        <p class="coins">10,000,000 coins</p>
+        <p class="price">$19.99</p>
+        <button onclick="addToCart('Pro Pack', 19.99)">Buy Now</button>
+      </div>
+
+      <div class="package" data-amount="50000000" data-price="79.99">
+        <div class="package-icon">👑</div>
+        <h2>Legend Pack</h2>
+        <p class="coins">50,000,000 coins</p>
+        <p class="price">$79.99</p>
+        <button onclick="addToCart('Legend Pack', 79.99)">Buy Now</button>
+      </div>
+
+      <div class="package" data-amount="100000000" data-price="149.99">
+        <div class="badge">⭐ BEST VALUE</div>
+        <div class="package-icon">🚀</div>
+        <h2>God Pack</h2>
+        <p class="coins">100,000,000 coins</p>
+        <p class="price">$149.99</p>
+        <button onclick="addToCart('God Pack', 149.99)">Buy Now</button>
+      </div>
+    </section>
+
+    <aside id="cart-panel" class="cart-panel hidden">
+      <h2>🛒 Your Cart</h2>
+      <ul id="cart-items"></ul>
+      <p class="total">Total: $<span id="cart-total">0.00</span></p>
+      <button class="checkout-btn" onclick="checkout()">Checkout</button>
+      <button class="close-btn" onclick="toggleCart()">Close</button>
+    </aside>
+  </main>
+
+  <footer>
+    <p>⚠️ Demo site — not a real shop. Built for fun! 🧱</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
